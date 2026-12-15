@@ -55,7 +55,7 @@
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,neovim,vscode,vscodium, figma,postman&perline=7" />
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,neovim,vscode,vscodium,figma,postman&perline=7" />
 
 <img src="https://cdn.simpleicons.org/huggingface" width="48" />
 
